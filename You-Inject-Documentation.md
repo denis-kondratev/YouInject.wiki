@@ -1,4 +1,4 @@
-# Dependency Injection packge for Unity Game Engine
+## Dependency Injection packge for Unity Game Engine
 
 Краткое описание пакета
 
